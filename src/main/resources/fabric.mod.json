@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "blockvurgulama",
+  "version": "${version}",
+  "name": "Blok Vurgulama",
+  "description": "PvP kacisinda yerlestirilebilir blok konumlarini renkli olarak vurgular.",
+  "authors": ["Hakan"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.hakan.blockhighlight.BlockHighlightClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
